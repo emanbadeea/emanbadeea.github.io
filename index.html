@@ -99,6 +99,9 @@ h2{font:700 clamp(28px,3.6vw,40px)/1.15 var(--display);letter-spacing:-.03em}
 .lnk{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;color:var(--lav);text-underline-offset:4px}
 .lnk+.lnk{margin-left:18px}
 .lnk:hover{color:var(--mint)}
+.shot{margin:-28px -28px 24px;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:#1a1424}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.card:hover .shot img{transform:scale(1.04)}
 .big{background:linear-gradient(160deg,rgba(207,170,240,.16),rgba(181,241,217,.06) 70%),var(--glass)}
 
 /* Timeline */
@@ -148,7 +151,7 @@ footer{padding-block:32px 40px;color:var(--muted);font-size:14px;text-align:cent
 
 <nav class="nav" aria-label="Main">
   <b>EB</b>
-  <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+  <a href="#work">Work</a><a href="#games">Games</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
   <a class="go" href="#contact">Contact</a>
 </nav>
 
@@ -181,37 +184,73 @@ footer{padding-block:32px 40px;color:var(--muted);font-size:14px;text-align:cent
   <div class="wrap">
     <div class="head"><h2>Selected work</h2><p>Platforms and games I built at Saikoro, for clients and for our own products.</p></div>
     <div class="bento">
-      <article class="card c3 big"><div class="in">
+      <article class="card c2 big"><div class="shot"><img src="images/justayah.webp" alt="JustAyah course catalog page" width="960" height="600" loading="lazy"></div><div class="in">
         <p class="kind">E-learning</p><h3>JustAyah</h3>
         <p>A Quran memorization academy. I built the full bilingual front end, then worked on courses, learning and rewards in PHP.</p>
         <div><a class="lnk" href="https://justayah.com" rel="noopener">justayah.com</a></div>
         <ul class="tags"><li>PHP</li><li>MariaDB</li><li>JavaScript</li></ul>
       </div></article>
-      <article class="card c3"><div class="in">
+      <article class="card c2"><div class="shot"><img src="images/voko.webp" alt="VOKO home page" width="960" height="600" loading="lazy"></div><div class="in">
         <p class="kind">E-learning</p><h3>VOKO</h3>
         <p>A German-language learning platform. I built the front end, then worked on subscriptions, learning features and Arabic translations.</p>
+        
         <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
       </div></article>
-      <article class="card c2"><div class="in">
+      <article class="card c2"><div class="shot"><img src="images/deafgain.webp" alt="Deaf Gain home page" width="960" height="600" loading="lazy"></div><div class="in">
         <p class="kind">Platform</p><h3>Deaf Gain</h3>
         <p>A platform for the deaf and hard-of-hearing community, with RTL and LTR support.</p>
         <div><a class="lnk" href="https://deaf-gain.com" rel="noopener">deaf-gain.com</a></div>
         <ul class="tags"><li>PHP</li><li>MySQL</li></ul>
       </div></article>
-      <article class="card c2"><div class="in">
-        <p class="kind">Event games</p><h3>Hitachi and EUE Events</h3>
-        <p>Interactive games for corporate events, including a hazard-identification card game.</p>
+      <article class="card c2"><div class="shot"><img src="images/hitachi.webp" alt="Hitachi hazard card game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Event game</p><h3>Hitachi Events</h3>
+        <p>A hazard-identification card game for a corporate event, where players match hazards to the right actions.</p>
+        
         <ul class="tags"><li>PHP</li><li>JavaScript</li><li>MySQL</li></ul>
       </div></article>
-      <article class="card c2"><div class="in">
-        <p class="kind">Games</p><h3>Saikoro and Juhu games</h3>
-        <p>UNO, Sound Memory, Board Game, Battleship, Matching Bottle Challenge and Blocks Maze.</p>
+      <article class="card c2"><div class="shot"><img src="images/juhukids.webp" alt="Juhu Kids home page" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Website</p><h3>Juhu Kids</h3>
+        <p>The website of a German online academy for kids aged 6 to 15.</p>
+        <div><a class="lnk" href="https://juhukids.com" rel="noopener">juhukids.com</a></div>
         <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
       </div></article>
-      <article class="card c6" style="grid-column:span 6"><div class="in">
-        <p class="kind">Websites</p><h3>Saikoro and Juhu Kids</h3>
-        <p>The company website and the Juhu Kids German academy website.</p>
-        <div><a class="lnk" href="https://saikorotech.com" rel="noopener">saikorotech.com</a><a class="lnk" href="https://juhukids.com" rel="noopener">juhukids.com</a></div>
+      <article class="card c2"><div class="shot"><img src="images/saikoro.webp" alt="Saikoro home page" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Website</p><h3>Saikoro</h3>
+        <p>The company website for a studio that turns training and learning into games.</p>
+        <div><a class="lnk" href="https://saikorotech.com" rel="noopener">saikorotech.com</a></div>
+        <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<section id="games">
+  <div class="wrap">
+    <div class="head"><h2>Browser games</h2><p>Games I built in JavaScript for Saikoro, Juhu Kids and client events.</p></div>
+    <div class="bento">
+      <article class="card c2"><div class="shot"><img src="images/game-uno.webp" alt="UNO game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Card game</p><h3>UNO</h3>
+        <p>A card game against a bot, with a 30-second auto-skip on each turn.</p>
+      </div></article>
+      <article class="card c2"><div class="shot"><img src="images/game-soundmemory.webp" alt="Sound Memory game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Memory</p><h3>Sound Memory</h3>
+        <p>Watch and repeat a growing sequence of colors and sounds, level by level.</p>
+      </div></article>
+      <article class="card c2"><div class="shot"><img src="images/game-boardgame.webp" alt="Mountain View board game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Board game</p><h3>Board Game</h3>
+        <p>A four-player board game on an isometric board. Tap the dice to roll.</p>
+      </div></article>
+      <article class="card c2"><div class="shot"><img src="images/game-battleship.webp" alt="Battleship game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Strategy</p><h3>Battleship</h3>
+        <p>Drag your ships onto the grid, rotate them, and play against another player.</p>
+      </div></article>
+      <article class="card c2"><div class="shot"><img src="images/game-bottles.webp" alt="Matching Bottle Challenge game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Matching</p><h3>Matching Bottle Challenge</h3>
+        <p>Two players take turns matching bottles to the right slots and score points.</p>
+      </div></article>
+      <article class="card c2"><div class="shot"><img src="images/game-maze.webp" alt="Blocks Maze game" width="960" height="600" loading="lazy"></div><div class="in">
+        <p class="kind">Puzzle</p><h3>Blocks Maze</h3>
+        <p>An isometric maze. Pick a cell, find the way to the goal, and keep your steps low.</p>
       </div></article>
     </div>
   </div>
